@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+transcribe.log
+preview*.jpg
+asml_images_sheet.jpg
+qc_*.jpg
+chunk-*.mp4
+silent*.mp4
+mixed_*.m4a
+*.mp4
+_mix*.f32
+list.txt
+*.log
+out/

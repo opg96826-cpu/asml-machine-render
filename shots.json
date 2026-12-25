@@ -1,0 +1,1150 @@
+{
+  "title": "THE MOST IMPORTANT MACHINE ON EARTH",
+  "voiceover": "voiceover.mp3",
+  "duration": 966.0,
+  "stamp": [
+    "VELDHOVEN",
+    "1984"
+  ],
+  "music": {
+    "epic_from": 601.5,
+    "silence": [
+      [
+        109.1,
+        109.68
+      ],
+      [
+        254.6,
+        255.22
+      ],
+      [
+        443.4,
+        444.04
+      ],
+      [
+        600.85,
+        601.5
+      ],
+      [
+        660.8,
+        661.44
+      ],
+      [
+        830.7,
+        831.32
+      ]
+    ]
+  },
+  "music_db": -16,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "philips_factory_1929",
+        "zeiss_oberkochen",
+        "euv_tool_doe",
+        "wafer_color",
+        "nasa_cleanroom",
+        "optical_table"
+      ],
+      "target": "asml_hq",
+      "year": {
+        "text": "1984",
+        "at": 1.2
+      },
+      "sub": "Veldhoven \u00b7 The Netherlands",
+      "end": 4.34
+    },
+    {
+      "type": "living",
+      "start": 4.34,
+      "in": "cut",
+      "image": "asml_hq",
+      "label": "ASML Headquarters, Veldhoven",
+      "label_at": 4.8,
+      "zoom": 1.09,
+      "pan": 34,
+      "dark": 0.06,
+      "smoke": [
+        [
+          480,
+          620,
+          0.32
+        ]
+      ],
+      "end": 10.42
+    },
+    {
+      "type": "postcard",
+      "start": 10.42,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "b747_eva",
+          "label": "Three 747 cargo jets"
+        },
+        {
+          "img": "container_ship",
+          "label": "40 freight containers"
+        }
+      ],
+      "lines": [
+        {
+          "text": "150+ TONS",
+          "at": 10.9,
+          "size": 64
+        },
+        {
+          "text": "40 containers \u00b7 20 trucks",
+          "at": 12.6,
+          "size": 38
+        },
+        {
+          "text": "3 Boeing 747 cargo jets",
+          "at": 14.3,
+          "size": 38
+        }
+      ],
+      "foot": "Moving a single machine across the ocean",
+      "end": 21.5
+    },
+    {
+      "type": "plates",
+      "start": 21.5,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "euv_tool_doe",
+          "ring_at": 22.4
+        }
+      ],
+      "card": {
+        "head": "THE $200M\u2013$380M MACHINE",
+        "at": 21.9,
+        "lines": [
+          "Standard EUV sells for ~$200 million;",
+          "High-NA costs close to $380 million."
+        ]
+      },
+      "end": 25.52
+    },
+    {
+      "type": "living",
+      "start": 25.52,
+      "in": "blurwash",
+      "image": "vacuum_tweezers",
+      "label": "Inside the Vacuum Chamber",
+      "label_at": 26.1,
+      "zoom": 1.08,
+      "pan": -28,
+      "dark": 0.1,
+      "end": 33.4
+    },
+    {
+      "type": "postcard",
+      "start": 33.4,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "laser_ir",
+          "label": "First pulse: flatten tin"
+        },
+        {
+          "img": "laser_atoms",
+          "label": "Second pulse: 220,000\u00b0C"
+        }
+      ],
+      "lines": [
+        {
+          "text": "50,000 / SEC",
+          "at": 33.9,
+          "size": 58
+        },
+        {
+          "text": "Molten tin to plasma",
+          "at": 37.8,
+          "size": 38
+        },
+        {
+          "text": "40x hotter than sun",
+          "at": 47.4,
+          "size": 38
+        }
+      ],
+      "foot": "Double-pulse laser-produced plasma",
+      "end": 53.1
+    },
+    {
+      "type": "living",
+      "start": 53.1,
+      "in": "blurwash",
+      "image": "laser_asterix",
+      "label": "Extreme Ultraviolet Light \u2014 13.5 nm",
+      "label_at": 53.7,
+      "zoom": 1.07,
+      "pan": 32,
+      "dark": 0.08,
+      "end": 58.16
+    },
+    {
+      "type": "postcard",
+      "start": 58.16,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "wafer_plain",
+          "label": "Pure silicon wafer"
+        },
+        {
+          "img": "jwst_mirror_1",
+          "label": "Flattest mirrors ever made"
+        }
+      ],
+      "lines": [
+        {
+          "text": "NANOMETER PRECISION",
+          "at": 58.7,
+          "size": 50
+        },
+        {
+          "text": "Circuits thousands of times",
+          "at": 62.6,
+          "size": 36
+        },
+        {
+          "text": "thinner than a hair",
+          "at": 64.8,
+          "size": 36
+        }
+      ],
+      "end": 68.18
+    },
+    {
+      "type": "plates",
+      "start": 68.18,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "mri_csiro",
+          "ring_at": 69.08
+        },
+        {
+          "img": "f35_catapult",
+          "ring_at": 69.68
+        }
+      ],
+      "card": {
+        "head": "EVERY MODERN SYSTEM",
+        "at": 68.58,
+        "lines": [
+          "Smartphones, AI supercomputers, medical scanners,",
+          "satellites, and defense all depend on one machine."
+        ]
+      },
+      "end": 87.56
+    },
+    {
+      "type": "year",
+      "start": 87.56,
+      "in": "blurwash",
+      "image": "philips_oldest_1",
+      "year": {
+        "text": "1984",
+        "at": 90.2,
+        "side": "right",
+        "info": [
+          "EINDHOVEN \u00b7 THE NETHERLANDS",
+          "A leaky shed beside Philips"
+        ]
+      },
+      "foot": "How an accidental company built the most important machine on Earth",
+      "end": 109.68
+    },
+    {
+      "type": "title",
+      "start": 109.68,
+      "in": "bfly",
+      "title": "THE MACHINE",
+      "sub": "ASML \u00b7 1984 \u2014 Present",
+      "at": 109.9,
+      "sub_at": 111.1,
+      "end": 115.06
+    },
+    {
+      "type": "living",
+      "start": 115.06,
+      "in": "blurwash",
+      "image": "wafer_color",
+      "label": "Photolithography \u2014 Printing With Light",
+      "label_at": 115.7,
+      "zoom": 1.09,
+      "pan": -26,
+      "dark": 0.06,
+      "end": 129.8
+    },
+    {
+      "type": "postcard",
+      "start": 129.8,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "wafer_12in",
+          "label": "300 mm silicon wafer"
+        },
+        {
+          "img": "wafer_close",
+          "label": "Microscopic chip dies"
+        }
+      ],
+      "lines": [
+        {
+          "text": "PHOTOMASK & WAFER",
+          "at": 130.4,
+          "size": 52
+        },
+        {
+          "text": "Light through a blueprint",
+          "at": 133.8,
+          "size": 36
+        },
+        {
+          "text": "onto pure silicon",
+          "at": 146.2,
+          "size": 36
+        }
+      ],
+      "end": 149.38
+    },
+    {
+      "type": "plates",
+      "start": 149.38,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "nvidia_chip",
+          "ring_at": 150.28
+        }
+      ],
+      "card": {
+        "head": "MOORE'S LAW",
+        "at": 149.78,
+        "lines": [
+          "Every two years, twice as many transistors",
+          "on the same fingernail-sized slice of silicon."
+        ]
+      },
+      "end": 168.32
+    },
+    {
+      "type": "living",
+      "start": 168.32,
+      "in": "blurwash",
+      "image": "optical_table",
+      "label": "The Diffraction Wall of Physics",
+      "label_at": 169.0,
+      "zoom": 1.07,
+      "pan": 30,
+      "dark": 0.08,
+      "end": 190.42
+    },
+    {
+      "type": "postcard",
+      "start": 190.42,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "nikon_vintage",
+          "label": "Nikon optical legacy"
+        },
+        {
+          "img": "canon_a1",
+          "label": "Canon camera & lens giant"
+        }
+      ],
+      "lines": [
+        {
+          "text": "KINGS OF JAPAN",
+          "at": 191.0,
+          "size": 56
+        },
+        {
+          "text": "Nikon & Canon ruled optics",
+          "at": 197.9,
+          "size": 38
+        },
+        {
+          "text": "and owned every major fab",
+          "at": 204.5,
+          "size": 36
+        }
+      ],
+      "foot": "Decades of Japanese dominance in photolithography",
+      "end": 211.0
+    },
+    {
+      "type": "year",
+      "start": 211.0,
+      "in": "blurwash",
+      "image": "philips_factory_1929",
+      "year": {
+        "text": "1984",
+        "at": 217.5,
+        "side": "left",
+        "info": [
+          "PHILIPS + ASM INTERNATIONAL",
+          "Birth of ASM Lithography (ASML)"
+        ]
+      },
+      "end": 228.88
+    },
+    {
+      "type": "living",
+      "start": 228.88,
+      "in": "blurwash",
+      "image": "philips_oldest_2",
+      "label": "Eindhoven \u2014 The First Headquarters",
+      "label_at": 229.4,
+      "zoom": 1.08,
+      "pan": -32,
+      "dark": 0.1,
+      "end": 242.34
+    },
+    {
+      "type": "plates",
+      "start": 242.34,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "philips_building",
+          "ring_at": 243.24
+        }
+      ],
+      "card": {
+        "head": "THE PAS 2000",
+        "at": 242.74,
+        "lines": [
+          "ASML's first machine was so buggy that customers",
+          "returned it almost as fast as it shipped."
+        ]
+      },
+      "end": 255.22
+    },
+    {
+      "type": "title",
+      "start": 255.22,
+      "in": "bfly",
+      "title": "THE INTEGRATOR",
+      "sub": "Act II \u00b7 Breaking the Monopoly",
+      "at": 255.4,
+      "sub_at": 256.6,
+      "end": 261.5
+    },
+    {
+      "type": "living",
+      "start": 261.5,
+      "in": "blurwash",
+      "image": "asml_veldhoven_1",
+      "label": "ASML Campus, Veldhoven",
+      "label_at": 262.1,
+      "zoom": 1.07,
+      "pan": 34,
+      "dark": 0.06,
+      "end": 286.16
+    },
+    {
+      "type": "postcard",
+      "start": 286.16,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "zeiss_oberkochen",
+          "label": "Carl Zeiss, Oberkochen"
+        },
+        {
+          "img": "menlo_park_lab",
+          "label": "Specialist R&D heritage"
+        }
+      ],
+      "lines": [
+        {
+          "text": "CARL ZEISS ALLIANCE",
+          "at": 286.7,
+          "size": 50
+        },
+        {
+          "text": "Perfecting optics since 1846",
+          "at": 298.8,
+          "size": 36
+        },
+        {
+          "text": "Modular LEGO-like design",
+          "at": 303.4,
+          "size": 36
+        }
+      ],
+      "foot": "Too broke to build everything, ASML became a master integrator",
+      "end": 317.44
+    },
+    {
+      "type": "plates",
+      "start": 317.44,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "nasa_cleanroom",
+          "ring_at": 318.34
+        }
+      ],
+      "card": {
+        "head": "193 nm VS. 157 nm",
+        "at": 317.84,
+        "lines": [
+          "Nikon bet its future on calcium fluoride 157 nm.",
+          "The industry thought 193 nm had hit a dead end."
+        ]
+      },
+      "end": 349.78
+    },
+    {
+      "type": "year",
+      "start": 349.78,
+      "in": "blurwash",
+      "image": "tsmc_fab5",
+      "year": {
+        "text": "2002",
+        "at": 350.6,
+        "side": "right",
+        "info": [
+          "BURN LIN \u00b7 TSMC CONFERENCE",
+          "A drop of ultra-pure water"
+        ]
+      },
+      "end": 359.22
+    },
+    {
+      "type": "postcard",
+      "start": 359.22,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "tsmc_fab12b",
+          "label": "TSMC foundry partnership"
+        },
+        {
+          "img": "mariner_cleanroom",
+          "label": "Cleanroom fluid dynamics"
+        }
+      ],
+      "lines": [
+        {
+          "text": "193 to 134 nm",
+          "at": 360.0,
+          "size": 58
+        },
+        {
+          "text": "Light bends in water",
+          "at": 369.5,
+          "size": 38
+        },
+        {
+          "text": "Smaller transistors",
+          "at": 373.0,
+          "size": 38
+        }
+      ],
+      "foot": "Immersion lithography cracked open the Japanese monopoly",
+      "end": 395.28
+    },
+    {
+      "type": "living",
+      "start": 395.28,
+      "in": "blurwash",
+      "image": "tsmc_fab14b",
+      "label": "ASML Ships Commercial Immersion",
+      "label_at": 395.9,
+      "zoom": 1.08,
+      "pan": -28,
+      "dark": 0.08,
+      "end": 415.6
+    },
+    {
+      "type": "plates",
+      "start": 415.6,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "tsmc_rd",
+          "ring_at": 416.5
+        }
+      ],
+      "card": {
+        "head": "MONOPOLY BROKEN",
+        "at": 416.0,
+        "lines": [
+          "Nikon's billion-dollar 157 nm bet evaporated.",
+          "ASML became the undisputed leader of lithography."
+        ]
+      },
+      "end": 444.04
+    },
+    {
+      "type": "title",
+      "start": 444.04,
+      "in": "bfly",
+      "title": "13.5 NANOMETERS",
+      "sub": "Act III \u00b7 On the Edge of X-Rays",
+      "at": 444.3,
+      "sub_at": 445.5,
+      "end": 454.94
+    },
+    {
+      "type": "living",
+      "start": 454.94,
+      "in": "blurwash",
+      "image": "psyche_cleanroom",
+      "label": "Cleanroom \u2014 Cleaner Than Outer Space",
+      "label_at": 455.5,
+      "zoom": 1.08,
+      "pan": 30,
+      "dark": 0.07,
+      "end": 473.0
+    },
+    {
+      "type": "postcard",
+      "start": 473.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "jwst_testing",
+          "label": "Vacuum optical testing"
+        },
+        {
+          "img": "jwst_secondary",
+          "label": "Reflective optics only"
+        }
+      ],
+      "lines": [
+        {
+          "text": "NO AIR \u00b7 NO GLASS",
+          "at": 473.6,
+          "size": 56
+        },
+        {
+          "text": "Air absorbs EUV in an inch",
+          "at": 476.0,
+          "size": 36
+        },
+        {
+          "text": "Glass turns completely opaque",
+          "at": 489.2,
+          "size": 36
+        }
+      ],
+      "foot": "Entire optical path operates inside near-perfect vacuum",
+      "end": 506.0
+    },
+    {
+      "type": "plates",
+      "start": 506.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "jwst_mirror_2",
+          "ring_at": 506.9
+        }
+      ],
+      "card": {
+        "head": "BRAGG REFLECTORS",
+        "at": 506.4,
+        "lines": [
+          "40 to 50 alternating layers of molybdenum and silicon.",
+          "Each bounce loses ~30%; after 10 mirrors, >98% is gone."
+        ]
+      },
+      "end": 542.06
+    },
+    {
+      "type": "living",
+      "start": 542.06,
+      "in": "blurwash",
+      "image": "jwst_bloom",
+      "label": "Atomic Flatness \u2014 The Size of Germany",
+      "label_at": 542.6,
+      "zoom": 1.08,
+      "pan": -30,
+      "dark": 0.08,
+      "end": 559.9
+    },
+    {
+      "type": "plates",
+      "start": 559.9,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "rack_duga",
+          "ring_at": 560.8
+        }
+      ],
+      "card": {
+        "head": "MAKING THE LIGHT",
+        "at": 560.3,
+        "lines": [
+          "Harder than vacuum. Harder than mirrors.",
+          "Deadlines slipped through the late 2000s."
+        ]
+      },
+      "end": 582.9
+    },
+    {
+      "type": "living",
+      "start": 582.9,
+      "in": "blurwash",
+      "image": "asml_veldhoven_2",
+      "label": "Stuck in Single-Digit Watts",
+      "label_at": 583.5,
+      "zoom": 1.07,
+      "pan": 28,
+      "dark": 0.1,
+      "end": 601.5
+    },
+    {
+      "type": "year",
+      "start": 601.5,
+      "in": "grid",
+      "image": "intel_fabs",
+      "year": {
+        "text": "2012",
+        "at": 602.0,
+        "side": "left",
+        "info": [
+          "CUSTOMER CO-INVESTMENT",
+          "Intel \u00b7 TSMC \u00b7 Samsung share the risk"
+        ]
+      },
+      "foot": "Three bitter rivals pooled billions to keep ASML alive",
+      "end": 619.6
+    },
+    {
+      "type": "postcard",
+      "start": 619.6,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "samsung_hq",
+          "label": "Samsung Electronics"
+        },
+        {
+          "img": "tsmc_fab21",
+          "label": "TSMC advanced fabs"
+        }
+      ],
+      "lines": [
+        {
+          "text": "23% EQUITY STAKE",
+          "at": 620.2,
+          "size": 56
+        },
+        {
+          "text": "Intel \u00b7 TSMC \u00b7 Samsung",
+          "at": 622.0,
+          "size": 38
+        },
+        {
+          "text": "Unprecedented R&D pact",
+          "at": 631.5,
+          "size": 36
+        }
+      ],
+      "foot": "Customer Co-Investment Program, 2012",
+      "end": 651.08
+    },
+    {
+      "type": "plates",
+      "start": 651.08,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "nvidia_aerial",
+          "ring_at": 651.98
+        }
+      ],
+      "card": {
+        "head": "$2.5B CYMER ACQUISITION",
+        "at": 651.48,
+        "lines": [
+          "ASML bought San Diego's Cymer to master the",
+          "stubborn laser-produced plasma light source."
+        ]
+      },
+      "end": 661.44
+    },
+    {
+      "type": "title",
+      "start": 661.44,
+      "in": "bfly",
+      "title": "THE BREAKTHROUGH",
+      "sub": "Act IV \u00b7 Plasma & Speed",
+      "at": 661.6,
+      "sub_at": 662.8,
+      "end": 665.1
+    },
+    {
+      "type": "living",
+      "start": 665.1,
+      "in": "blurwash",
+      "image": "f18_night_launch",
+      "label": "Faster Than a Fighter Jet Catapult",
+      "label_at": 665.7,
+      "zoom": 1.08,
+      "pan": 34,
+      "dark": 0.06,
+      "end": 686.24
+    },
+    {
+      "type": "postcard",
+      "start": 686.24,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "f18_launch",
+          "label": "7G wafer-stage acceleration"
+        },
+        {
+          "img": "rack_nersc",
+          "label": "Precision control systems"
+        }
+      ],
+      "lines": [
+        {
+          "text": "7G ACCELERATION",
+          "at": 687.0,
+          "size": 56
+        },
+        {
+          "text": "Stop & align under 2 nm",
+          "at": 722.7,
+          "size": 38
+        },
+        {
+          "text": "Roughly 10 silicon atoms wide",
+          "at": 727.0,
+          "size": 38
+        }
+      ],
+      "foot": "50,000 laser hits per second on a moving tin target",
+      "end": 729.5
+    },
+    {
+      "type": "year",
+      "start": 729.5,
+      "in": "blurwash",
+      "image": "dc_google_tony",
+      "year": {
+        "text": "2017",
+        "at": 730.2,
+        "side": "right",
+        "info": [
+          "HIGH-VOLUME MANUFACTURING",
+          "EUV finally enters commercial fabs"
+        ]
+      },
+      "end": 741.48
+    },
+    {
+      "type": "living",
+      "start": 741.48,
+      "in": "blurwash",
+      "image": "nvidia_hq",
+      "label": "7 nm \u00b7 5 nm \u00b7 3 nm \u00b7 2 nm",
+      "label_at": 742.0,
+      "zoom": 1.09,
+      "pan": -28,
+      "dark": 0.06,
+      "end": 764.44
+    },
+    {
+      "type": "postcard",
+      "start": 764.44,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "fiber_illum",
+          "label": "5,000+ global suppliers"
+        },
+        {
+          "img": "fiber_install",
+          "label": "100,000+ precision parts"
+        }
+      ],
+      "lines": [
+        {
+          "text": "GLOBAL BLUEPRINT",
+          "at": 765.0,
+          "size": 54
+        },
+        {
+          "text": "Veldhoven \u00b7 Oberkochen",
+          "at": 772.0,
+          "size": 38
+        },
+        {
+          "text": "Ditzingen \u00b7 San Diego",
+          "at": 781.0,
+          "size": 38
+        }
+      ],
+      "foot": "The most complex supply chain humanity has ever assembled",
+      "end": 798.68
+    },
+    {
+      "type": "plates",
+      "start": 798.68,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "vt_xserve_cluster",
+          "ring_at": 799.58
+        },
+        {
+          "img": "pdc_server_room",
+          "ring_at": 800.18
+        }
+      ],
+      "card": {
+        "head": "30 YEARS OF TACIT KNOWLEDGE",
+        "at": 799.08,
+        "lines": [
+          "Even with complete blueprints on paper,",
+          "a rival couldn't easily replicate this moat."
+        ]
+      },
+      "end": 817.04
+    },
+    {
+      "type": "living",
+      "start": 817.04,
+      "in": "blurwash",
+      "image": "dc_roof_cooling",
+      "label": "Damping Vibrations Miles Away",
+      "label_at": 817.6,
+      "zoom": 1.07,
+      "pan": 30,
+      "dark": 0.08,
+      "end": 831.32
+    },
+    {
+      "type": "title",
+      "start": 831.32,
+      "in": "bfly",
+      "title": "THE CHOKEPOINT",
+      "sub": "Act V \u00b7 Geopolitics & Export Controls",
+      "at": 831.5,
+      "sub_at": 832.7,
+      "end": 838.68
+    },
+    {
+      "type": "living",
+      "start": 838.68,
+      "in": "blurwash",
+      "image": "dc_us_infra",
+      "label": "Raw Material of AI & Security",
+      "label_at": 839.2,
+      "zoom": 1.08,
+      "pan": -26,
+      "dark": 0.08,
+      "end": 850.52
+    },
+    {
+      "type": "postcard",
+      "start": 850.52,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "samsung_pyeongtaek",
+          "label": "Washington \u00b7 Beijing \u00b7 The Hague"
+        },
+        {
+          "img": "substation_portal",
+          "label": "Strategic infrastructure"
+        }
+      ],
+      "lines": [
+        {
+          "text": "EXPORT CONTROLS",
+          "at": 851.2,
+          "size": 54
+        },
+        {
+          "text": "Since 2019: no EUV to China",
+          "at": 860.4,
+          "size": 38
+        },
+        {
+          "text": "Immersion rules widened",
+          "at": 870.5,
+          "size": 36
+        }
+      ],
+      "end": 860.2
+    },
+    {
+      "type": "year",
+      "start": 860.2,
+      "in": "blurwash",
+      "image": "dc_amazon_boardman",
+      "year": {
+        "text": "2019",
+        "at": 860.6,
+        "side": "left",
+        "info": [
+          "DUTCH EXPORT LICENSES",
+          "EUV restricted from China"
+        ]
+      },
+      "end": 877.04
+    },
+    {
+      "type": "plates",
+      "start": 877.04,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "rack_amravati",
+          "ring_at": 877.94
+        },
+        {
+          "img": "fiber_queens",
+          "ring_at": 878.54
+        }
+      ],
+      "card": {
+        "head": "DOMESTIC PUSH",
+        "at": 877.44,
+        "lines": [
+          "Tens of billions poured into self-reliance.",
+          "Replicating Zeiss, Trumpf, Cymer remains immense."
+        ]
+      },
+      "end": 900.44
+    },
+    {
+      "type": "year",
+      "start": 900.44,
+      "in": "blurwash",
+      "image": "a320_flight",
+      "year": {
+        "text": "2024",
+        "at": 903.9,
+        "side": "right",
+        "info": [
+          "HIGH-NA EUV \u00b7 $380 MILLION",
+          "Weight of two Airbus A320 jets"
+        ]
+      },
+      "end": 909.38
+    },
+    {
+      "type": "living",
+      "start": 909.38,
+      "in": "blurwash",
+      "image": "a320_landing",
+      "label": "1.7\u00d7 Smaller \u2014 Road to 1 Nanometer",
+      "label_at": 910.0,
+      "zoom": 1.07,
+      "pan": 30,
+      "dark": 0.06,
+      "end": 924.84
+    },
+    {
+      "type": "postcard",
+      "start": 924.84,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "mri_philips",
+          "label": "Philips roots to global AI"
+        },
+        {
+          "img": "msft_redmond_aerial",
+          "label": "Digital economy backbone"
+        }
+      ],
+      "lines": [
+        {
+          "text": "40 YEARS LATER",
+          "at": 925.4,
+          "size": 58
+        },
+        {
+          "text": "From a leaking Dutch shed",
+          "at": 926.5,
+          "size": 36
+        },
+        {
+          "text": "to hundreds of billions",
+          "at": 929.8,
+          "size": 36
+        }
+      ],
+      "end": 936.3
+    },
+    {
+      "type": "plates",
+      "start": 936.3,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "mri_scanner",
+          "ring_at": 937.2
+        },
+        {
+          "img": "dc_google_const",
+          "ring_at": 937.8
+        }
+      ],
+      "card": {
+        "head": "LIGHT HOTTER THAN THE SUN",
+        "at": 936.7,
+        "lines": [
+          "Every phone, AI query, film, and airliner",
+          "touches silicon carved in Veldhoven."
+        ]
+      },
+      "end": 949.3
+    },
+    {
+      "type": "living",
+      "start": 949.3,
+      "in": "blurwash",
+      "image": "amazon_plaza",
+      "label": "One Fragile Global Chain of Trust",
+      "label_at": 949.9,
+      "zoom": 1.06,
+      "pan": -22,
+      "dark": 0.1,
+      "end": 962.2
+    },
+    {
+      "type": "endcard",
+      "start": 962.2,
+      "in": "tvoff",
+      "title": "ASML",
+      "sub": "The Most Important Machine on Earth",
+      "end": 966.0
+    }
+  ]
+}

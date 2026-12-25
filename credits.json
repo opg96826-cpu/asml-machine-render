@@ -1,0 +1,662 @@
+{
+  "asml_hq": {
+    "file": "File:ASML headquarters Veldhoven.jpg",
+    "licence": "Public domain",
+    "author": "A ansems",
+    "source": "https://commons.wikimedia.org/wiki/File%3AASML_headquarters_Veldhoven.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "asml_veldhoven_1": {
+    "file": "File:20080825 Veldhoven ASML DSCF0349.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "HHahn",
+    "source": "https://commons.wikimedia.org/wiki/File%3A20080825_Veldhoven_ASML_DSCF0349.jpg",
+    "size": [
+      1280,
+      689
+    ]
+  },
+  "asml_veldhoven_2": {
+    "file": "File:20080825 Veldhoven ASML DSCF0350.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "HHahn",
+    "source": "https://commons.wikimedia.org/wiki/File%3A20080825_Veldhoven_ASML_DSCF0350.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "euv_tool_doe": {
+    "file": "File:Extreme ultraviolet lithography tool.jpg",
+    "licence": "Public domain",
+    "author": "Lawrence Livermore National Laboratory",
+    "source": "https://commons.wikimedia.org/wiki/File%3AExtreme_ultraviolet_lithography_tool.jpg",
+    "size": [
+      713,
+      605
+    ]
+  },
+  "philips_oldest_1": {
+    "file": "File:Oudste fabriek N.V. Philips - Eindhoven - 20068442 - RCE.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Loek Tangel",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOudste_fabriek_N.V._Philips_-_Eindhoven_-_20068442_-_RCE.jpg",
+    "size": [
+      1280,
+      841
+    ]
+  },
+  "philips_oldest_2": {
+    "file": "File:Oudste fabriek N.V. Philips - Eindhoven - 20068443 - RCE.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Loek Tangel",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOudste_fabriek_N.V._Philips_-_Eindhoven_-_20068443_-_RCE.jpg",
+    "size": [
+      1280,
+      841
+    ]
+  },
+  "philips_factory_1929": {
+    "file": "File:Gloeilampenfabriek Philips - Philips Light Bulb Factory (5709688790).jpg",
+    "licence": "No restrictions",
+    "author": "Het Nieuwe Instituut - Architecture Collection",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGloeilampenfabriek_Philips_-_Philips_Light_Bulb_Factory_%285709688790%29.jpg",
+    "size": [
+      1280,
+      966
+    ]
+  },
+  "philips_building": {
+    "file": "File:Gebouw Philips Nederland.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Alex P. Kok",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGebouw_Philips_Nederland.jpg",
+    "size": [
+      1280,
+      1057
+    ]
+  },
+  "zeiss_oberkochen": {
+    "file": "File:Carl Zeiss AG, Oberkochen an einem Sonntag - panoramio.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Johannes Geiger",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACarl_Zeiss_AG%2C_Oberkochen_an_einem_Sonntag_-_panoramio.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "tsmc_fab21": {
+    "file": "File:231105-1 TSMC Fab 21 construction.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Hunter Trick (TrickHunter)",
+    "source": "https://commons.wikimedia.org/wiki/File%3A231105-1_TSMC_Fab_21_construction.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "tsmc_fab12b": {
+    "file": "File:Building of Taiwan Semiconductor Manufacturing Fab 12B at night.jpg",
+    "licence": "CC BY 2.0",
+    "author": "\u66fe \u6210\u8a13",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABuilding_of_Taiwan_Semiconductor_Manufacturing_Fab_12B_at_night.jpg",
+    "size": [
+      1280,
+      854
+    ]
+  },
+  "tsmc_fab5": {
+    "file": "File:TSMC Fab5.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "Peellden",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATSMC_Fab5.JPG",
+    "size": [
+      1280,
+      857
+    ]
+  },
+  "tsmc_rd": {
+    "file": "File:TSMC Global R\uff06D Center at night.jpg",
+    "licence": "CC BY 2.0",
+    "author": "\u66fe \u6210\u8a13",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATSMC_Global_R%EF%BC%86D_Center_at_night.jpg",
+    "size": [
+      1280,
+      854
+    ]
+  },
+  "tsmc_fab14b": {
+    "file": "File:TSMC Fab 14B May 2025 2.jpg",
+    "licence": "CC BY 4.0",
+    "author": "4300streetcar",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATSMC_Fab_14B_May_2025_2.jpg",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  "intel_fabs": {
+    "file": "File:Intel Fab 12, Fab 22, Fab 32.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "neepster",
+    "source": "https://commons.wikimedia.org/wiki/File%3AIntel_Fab_12%2C_Fab_22%2C_Fab_32.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "samsung_hq": {
+    "file": "File:Samsung headquarters.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Oskar Alexanderson",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASamsung_headquarters.jpg",
+    "size": [
+      1280,
+      1014
+    ]
+  },
+  "samsung_pyeongtaek": {
+    "file": "File:President Biden visited the Samsung Electronics Pyeongtaek Campus (3).jpg",
+    "licence": "Public domain",
+    "author": "Office of the President of the United States",
+    "source": "https://commons.wikimedia.org/wiki/File%3APresident_Biden_visited_the_Samsung_Electronics_Pyeongtaek_Campus_%283%29.jpg",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  "nikon_vintage": {
+    "file": "File:Vintage Nikon L35AF (Auto Focus) Camera, 35mm f2.8 Lens, Nikon's First Compact Camera, Made In Japan, Released In 1983 (35789358031).jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Joe Haupt from USA",
+    "source": "https://commons.wikimedia.org/wiki/File%3AVintage_Nikon_L35AF_%28Auto_Focus%29_Camera%2C_35mm_f2.8_Lens%2C_Nikon%27s_First_Compact_Camera%2C_Made_In_Japan%2C_Released_In_1983_%2835789358031%29.jpg",
+    "size": [
+      1280,
+      778
+    ]
+  },
+  "canon_a1": {
+    "file": "File:Vintage Canon 35mm SLR Film Camera, Model A-1, All-Digital Control, Made In Japan, Circa 1978 (35311675045).jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Joe Haupt from USA",
+    "source": "https://commons.wikimedia.org/wiki/File%3AVintage_Canon_35mm_SLR_Film_Camera%2C_Model_A-1%2C_All-Digital_Control%2C_Made_In_Japan%2C_Circa_1978_%2835311675045%29.jpg",
+    "size": [
+      1280,
+      1015
+    ]
+  },
+  "b747_eva": {
+    "file": "File:B-16462 B747-45E (SCD) Eva Air BKK 31MAR06 (6539733803).jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Ken Fielding",
+    "source": "https://commons.wikimedia.org/wiki/File%3AB-16462_B747-45E_%28SCD%29_Eva_Air_BKK_31MAR06_%286539733803%29.jpg",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  "nasa_cleanroom": {
+    "file": "File:Clean room.jpg",
+    "licence": "Public domain",
+    "author": "Uploaded by Duk 08:45, 16 Feb 2005 (UTC)",
+    "source": "https://commons.wikimedia.org/wiki/File%3AClean_room.jpg",
+    "size": [
+      1280,
+      992
+    ]
+  },
+  "mariner_cleanroom": {
+    "file": "File:Mariner-4-lift-test-jpl-clean-room.jpg",
+    "licence": "Public domain",
+    "author": "NASA/JPL-Caltech",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMariner-4-lift-test-jpl-clean-room.jpg",
+    "size": [
+      1280,
+      978
+    ]
+  },
+  "jwst_testing": {
+    "file": "File:NASA\u2019s James Webb Space Telescope Has Completed Testing.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Chris Gunn",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANASA%E2%80%99s_James_Webb_Space_Telescope_Has_Completed_Testing.jpg",
+    "size": [
+      1280,
+      1025
+    ]
+  },
+  "jwst_mirror_1": {
+    "file": "File:James Webb Space Telescope's Golden Mirror Unveiled (26076364723).jpg",
+    "licence": "Public domain",
+    "author": "Chris Gunn",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJames_Webb_Space_Telescope%27s_Golden_Mirror_Unveiled_%2826076364723%29.jpg",
+    "size": [
+      1280,
+      1839
+    ]
+  },
+  "jwst_mirror_2": {
+    "file": "File:JWST's Golden Mirror Revealed (26629435941).jpg",
+    "licence": "Public domain",
+    "author": "Chris Gunn",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJWST%27s_Golden_Mirror_Revealed_%2826629435941%29.jpg",
+    "size": [
+      1280,
+      1117
+    ]
+  },
+  "jwst_secondary": {
+    "file": "File:Webb Telescope's Secondary Mirror Looks Like a Giant Sun (8167432686).jpg",
+    "licence": "Public domain",
+    "author": "Chris Gunn",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWebb_Telescope%27s_Secondary_Mirror_Looks_Like_a_Giant_Sun_%288167432686%29.jpg",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  "jwst_bloom": {
+    "file": "File:James Webb Space Telescope Mirror Seen in Full Bloom (33433274343).jpg",
+    "licence": "Public domain",
+    "author": "NASA's James Webb Space Telescope from Greenbelt, MD, USA",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJames_Webb_Space_Telescope_Mirror_Seen_in_Full_Bloom_%2833433274343%29.jpg",
+    "size": [
+      1280,
+      837
+    ]
+  },
+  "optical_table": {
+    "file": "File:Optical table - Up view.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Giorgio Brida from Torino, Italy",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOptical_table_-_Up_view.jpg",
+    "size": [
+      1280,
+      719
+    ]
+  },
+  "laser_ir": {
+    "file": "File:Infrared (1064 nm) Laser Beams and Pre-Mode Cleaner.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Tobin from Rochester, NY, USA",
+    "source": "https://commons.wikimedia.org/wiki/File%3AInfrared_%281064_nm%29_Laser_Beams_and_Pre-Mode_Cleaner.jpg",
+    "size": [
+      1280,
+      851
+    ]
+  },
+  "laser_asterix": {
+    "file": "File:Prague asterix laser system.jpeg",
+    "licence": "CC BY-SA 4.0",
+    "author": "FDominec",
+    "source": "https://commons.wikimedia.org/wiki/File%3APrague_asterix_laser_system.jpeg",
+    "size": [
+      1280,
+      525
+    ]
+  },
+  "laser_atoms": {
+    "file": "File:Cold atoms experiment 02.JPG",
+    "licence": "CC BY-SA 4.0",
+    "author": "Tomasz Kawalec",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACold_atoms_experiment_02.JPG",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  "vacuum_tweezers": {
+    "file": "File:Table GWMorley.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Gavin Morley",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATable_GWMorley.jpg",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  "mri_csiro": {
+    "file": "File:CSIRO ScienceImage 3488 Patient undergoing MRI scan in Westmead Hospital Sydney.jpg",
+    "licence": "CC BY 3.0",
+    "author": "Westmead Hospital, CSIRO",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACSIRO_ScienceImage_3488_Patient_undergoing_MRI_scan_in_Westmead_Hospital_Sydney.jpg",
+    "size": [
+      1280,
+      845
+    ]
+  },
+  "mri_philips": {
+    "file": "File:MRI-Philips.JPG",
+    "licence": "CC BY 3.0",
+    "author": "Jan Ainali",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMRI-Philips.JPG",
+    "size": [
+      1280,
+      1168
+    ]
+  },
+  "mri_scanner": {
+    "file": "File:An MRI scanner.JPG",
+    "licence": "CC BY-SA 4.0",
+    "author": "Walter Davies",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAn_MRI_scanner.JPG",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "f35_catapult": {
+    "file": "File:F-35C Lightning II at-sea trials 141104-N-ZZ999-017.jpg",
+    "licence": "Public domain",
+    "author": "CVN 68",
+    "source": "https://commons.wikimedia.org/wiki/File%3AF-35C_Lightning_II_at-sea_trials_141104-N-ZZ999-017.jpg",
+    "size": [
+      1280,
+      1006
+    ]
+  },
+  "f18_night_launch": {
+    "file": "File:A U.S. Navy F-A-18F Super Hornet is prepared for a nighttime catapult launch from the aircraft carrier USS George Washington (CVN 73) as the ship conducts flight operations in the Philippine Sea 130926-N-XN177-041.jpg",
+    "licence": "Public domain",
+    "author": "DoD photo by Petty Officer 3rd Class Peter Burghart, U.S. Navy.  (Released)",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_U.S._Navy_F-A-18F_Super_Hornet_is_prepared_for_a_nighttime_catapult_launch_from_the_aircraft_carrier_USS_George_Washington_%28CVN_73%29_as_the_ship_conducts_flight_operations_in_the_Philippine_Sea_130926-N-XN177-041.jpg",
+    "size": [
+      1280,
+      914
+    ]
+  },
+  "f18_launch": {
+    "file": "File:US Navy 030125-N-1058W-006 An F-A-18 Hornet strike fighter launches from catapult one on the flight deck aboard the nuclear powered aircraft carrier USS Harry S. Truman (CVN 75).jpg",
+    "licence": "Public domain",
+    "author": "U.S. Navy photo by Photographer's Mate 2nd Class H. Dwain Willis.",
+    "source": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_030125-N-1058W-006_An_F-A-18_Hornet_strike_fighter_launches_from_catapult_one_on_the_flight_deck_aboard_the_nuclear_powered_aircraft_carrier_USS_Harry_S._Truman_%28CVN_75%29.jpg",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  "a320_flight": {
+    "file": "File:Aero Flight Airbus A320.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "KlausF",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAero_Flight_Airbus_A320.jpg",
+    "size": [
+      1280,
+      802
+    ]
+  },
+  "a320_landing": {
+    "file": "File:Airbus A320neo landing 08.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Don-vip",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAirbus_A320neo_landing_08.jpg",
+    "size": [
+      1280,
+      687
+    ]
+  },
+  "container_ship": {
+    "file": "File:Container ship The CSCL Indian Ocean in the Port of Felixstowe (43954818414).jpg",
+    "licence": "CC BY 2.0",
+    "author": "John Fielding from Norwich, UK",
+    "source": "https://commons.wikimedia.org/wiki/File%3AContainer_ship_The_CSCL_Indian_Ocean_in_the_Port_of_Felixstowe_%2843954818414%29.jpg",
+    "size": [
+      1280,
+      1010
+    ]
+  },
+  "psyche_cleanroom": {
+    "file": "File:NASA's Psyche Spacecraft Mate to Payload Attach Fitting (PAF) (KSC-20230920-PH-KLS03 0048).jpg",
+    "licence": "Public domain",
+    "author": "NASA Kennedy Space Center / NASA/Kim Shiflett",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANASA%27s_Psyche_Spacecraft_Mate_to_Payload_Attach_Fitting_%28PAF%29_%28KSC-20230920-PH-KLS03_0048%29.jpg",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  "wafer_color": {
+    "file": "File:Silicon Wafer 20190210.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Enrique Jim\u00e9nez",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASilicon_Wafer_20190210.jpg",
+    "size": [
+      2000,
+      1331
+    ]
+  },
+  "wafer_12in": {
+    "file": "File:12-inch silicon wafer.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Peellden",
+    "source": "https://commons.wikimedia.org/wiki/File%3A12-inch_silicon_wafer.jpg",
+    "size": [
+      1280,
+      1280
+    ]
+  },
+  "wafer_close": {
+    "file": "File:Silicon wafer close view.jpg",
+    "licence": "CC BY 4.0",
+    "author": "Le hollandais volant",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASilicon_wafer_close_view.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "wafer_plain": {
+    "file": "File:Silicon wafer.jpg",
+    "licence": "Public domain",
+    "author": "Inductiveload",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASilicon_wafer.jpg",
+    "size": [
+      1732,
+      1750
+    ]
+  },
+  "nvidia_chip": {
+    "file": "File:Nvidia maxwell-chip.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Kavish555in",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANvidia_maxwell-chip.jpg",
+    "size": [
+      2000,
+      1346
+    ]
+  },
+  "nvidia_hq": {
+    "file": "File:NVIDIA Headquarters.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Coolcaesar",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANVIDIA_Headquarters.jpg",
+    "size": [
+      2000,
+      1223
+    ]
+  },
+  "nvidia_aerial": {
+    "file": "File:Nvidia campus aerial.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Dicklyon",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANvidia_campus_aerial.jpg",
+    "size": [
+      825,
+      1025
+    ]
+  },
+  "dc_google_tony": {
+    "file": "File:Google Datacenter - The Dalles, Oregon (17832143871).jpg",
+    "licence": "CC BY 2.0",
+    "author": "Tony Webster from Minneapolis, Minnesota, United States",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGoogle_Datacenter_-_The_Dalles%2C_Oregon_%2817832143871%29.jpg",
+    "size": [
+      2000,
+      1268
+    ]
+  },
+  "dc_google_const": {
+    "file": "File:Inside Google datacenter during construction (2007) - panoramio.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "erwinboogert",
+    "source": "https://commons.wikimedia.org/wiki/File%3AInside_Google_datacenter_during_construction_%282007%29_-_panoramio.jpg",
+    "size": [
+      2000,
+      1328
+    ]
+  },
+  "dc_amazon_boardman": {
+    "file": "File:Amazon Datacenter.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Visitor7",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAmazon_Datacenter.jpg",
+    "size": [
+      2000,
+      1333
+    ]
+  },
+  "dc_roof_cooling": {
+    "file": "File:Data center roof.jpg",
+    "licence": "CC0",
+    "author": "Rsparks3",
+    "source": "https://commons.wikimedia.org/wiki/File%3AData_center_roof.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "dc_us_infra": {
+    "file": "File:Data center infrastructure in the United States.jpg",
+    "licence": "Public domain",
+    "author": "DOE/National Renewable Energy Laboratory (NREL)",
+    "source": "https://commons.wikimedia.org/wiki/File%3AData_center_infrastructure_in_the_United_States.jpg",
+    "size": [
+      2000,
+      1294
+    ]
+  },
+  "rack_amravati": {
+    "file": "File:Racks Amravati Data Center.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "PiDatacenters",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARacks_Amravati_Data_Center.jpg",
+    "size": [
+      2000,
+      1334
+    ]
+  },
+  "rack_nersc": {
+    "file": "File:Rear of rack at NERSC data center - closeup.jpg",
+    "licence": "CC0",
+    "author": "Derrick Coetzee from Berkeley, CA, USA",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+    "size": [
+      1280,
+      1926
+    ]
+  },
+  "rack_duga": {
+    "file": "File:Duga-1 radar data center inside empty server racks 2018.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Jo\u00ebl van der Loo",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADuga-1_radar_data_center_inside_empty_server_racks_2018.jpg",
+    "size": [
+      2000,
+      1331
+    ]
+  },
+  "pdc_server_room": {
+    "file": "File:PDC server room.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Esquilo",
+    "source": "https://commons.wikimedia.org/wiki/File%3APDC_server_room.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "vt_xserve_cluster": {
+    "file": "File:Virginia tech xserve cluster.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Christopher Bowns",
+    "source": "https://commons.wikimedia.org/wiki/File%3AVirginia_tech_xserve_cluster.jpg",
+    "size": [
+      2000,
+      2666
+    ]
+  },
+  "fiber_illum": {
+    "file": "File:Fiber optic illuminated.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Hustvedt",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFiber_optic_illuminated.jpg",
+    "size": [
+      2000,
+      1253
+    ]
+  },
+  "fiber_install": {
+    "file": "File:202nd EIS \u201cCable Dawgs\u201d install fiber optic cable (9176586).jpg",
+    "licence": "Public domain",
+    "author": "U.S. Air Force photo by Senior Airman Grace Turpin",
+    "source": "https://commons.wikimedia.org/wiki/File%3A202nd_EIS_%E2%80%9CCable_Dawgs%E2%80%9D_install_fiber_optic_cable_%289176586%29.jpg",
+    "size": [
+      2000,
+      1330
+    ]
+  },
+  "fiber_queens": {
+    "file": "File:Layout and installation of fiber optic cable in a communication rack in Queens. (49281539746).jpg",
+    "licence": "CC BY 2.0",
+    "author": "MTA Capital Construction Mega Projects",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALayout_and_installation_of_fiber_optic_cable_in_a_communication_rack_in_Queens._%2849281539746%29.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "msft_redmond_aerial": {
+    "file": "File:Microsoft Redmond Campus redevelopment aerial view, Sept. 2021.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Atomic Taco",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMicrosoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg",
+    "size": [
+      2000,
+      1333
+    ]
+  },
+  "amazon_plaza": {
+    "file": "File:Seattle - Amazon.com Campus Grand Plaza 01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Joe Mabel",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASeattle_-_Amazon.com_Campus_Grand_Plaza_01.jpg",
+    "size": [
+      2000,
+      1328
+    ]
+  },
+  "substation_portal": {
+    "file": "File:Abspannportal.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "MdE",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAbspannportal.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "menlo_park_lab": {
+    "file": "Edison's Menlo Park Lab.jpg",
+    "licence": "CC0",
+    "author": "Credit Line: Public domain, courtesy AIP Emilio Segr\u00e8 Visual Archives, Physics T",
+    "source": "https://commons.wikimedia.org/wiki/File:Edison%27s_Menlo_Park_Lab.jpg",
+    "size": [
+      2000,
+      1320
+    ]
+  }
+}
